@@ -40,3 +40,4 @@ A concise reference to concepts used throughout the handbook. Entries are explan
 - **Rate limiting** — Restricting request volume over time to protect a service and allocate capacity fairly.
 - **Retrieval-augmented generation** — A pattern that retrieves relevant external information and supplies it as context to a generative model.
 - **Replication** — Keeping multiple copies of data or service instances to support availability or scale.
+- **Rollback** — Returning a deployment or configuration to a previously known version.
