@@ -23,3 +23,4 @@ A concise reference to concepts used throughout the handbook. Entries are explan
 - **Horizontal scaling** — Increasing capacity by adding instances or nodes that share the workload.
 - **Inference** — Using a trained model to produce outputs from new input data.
 - **Inference server** — A service that loads models and exposes prediction requests over a network interface.
+- **Ingress** — A rule or controller that routes external network traffic to services inside a cluster.
