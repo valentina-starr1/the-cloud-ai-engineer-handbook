@@ -11,3 +11,4 @@ A concise reference to concepts used throughout the handbook. Entries are explan
 - **Blue-green deployment** — Maintaining two production environments and shifting traffic to the new one after it is ready.
 - **Canary release** — Sending a small share of production traffic to a new version before expanding the rollout.
 - **Checkpoint** — A saved snapshot of model or training state that allows work to resume or a model to be restored.
+- **Container** — A packaged application and its dependencies that runs with an isolated process environment.
