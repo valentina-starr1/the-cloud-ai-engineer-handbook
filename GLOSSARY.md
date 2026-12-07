@@ -20,3 +20,4 @@ A concise reference to concepts used throughout the handbook. Entries are explan
 - **Feature store** — A system for defining, managing, and serving features used by machine learning models.
 - **Fine-tuning** — Further training a pretrained model on a focused dataset to adapt its behavior to a task or domain.
 - **GPU** — A parallel processor commonly used to accelerate neural network training and inference.
+- **Horizontal scaling** — Increasing capacity by adding instances or nodes that share the workload.
