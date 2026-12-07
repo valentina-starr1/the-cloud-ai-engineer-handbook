@@ -8,3 +8,4 @@ A concise reference to concepts used throughout the handbook. Entries are explan
 
 - **Autoscaling** — Adjusting the number of service replicas or compute nodes in response to observed or forecast demand.
 - **Batch inference** — Running predictions over a collection of inputs together, often to improve throughput and resource efficiency.
+- **Blue-green deployment** — Maintaining two production environments and shifting traffic to the new one after it is ready.
