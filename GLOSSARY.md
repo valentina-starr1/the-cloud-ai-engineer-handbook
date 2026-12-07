@@ -27,3 +27,4 @@ A concise reference to concepts used throughout the handbook. Entries are explan
 - **Infrastructure as code** — Managing infrastructure configuration through version-controlled declarative or imperative files.
 - **Latency** — The elapsed time between a request being made and its response being available.
 - **Load balancer** — A component that distributes requests across multiple service instances.
+- **LoRA** — Low-Rank Adaptation, a parameter-efficient fine-tuning method that trains small adapter matrices.
