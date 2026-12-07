@@ -52,3 +52,4 @@ A concise reference to concepts used throughout the handbook. Entries are explan
 - **Vertical scaling** — Increasing the resources, such as CPU or memory, assigned to a single node or instance.
 - **Virtual private cloud** — A logically isolated network environment in a cloud provider.
 - **Warm pool** — A set of pre-initialized instances kept ready to reduce startup delay when capacity is needed.
+- **Workload identity** — A verifiable identity assigned to software workloads for authentication and access control.
