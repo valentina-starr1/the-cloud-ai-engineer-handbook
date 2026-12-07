@@ -54,3 +54,4 @@ A concise reference to concepts used throughout the handbook. Entries are explan
 - **Warm pool** — A set of pre-initialized instances kept ready to reduce startup delay when capacity is needed.
 - **Workload identity** — A verifiable identity assigned to software workloads for authentication and access control.
 - **Zero-downtime deployment** — A deployment strategy intended to keep the service available while a new version is introduced.
+- **Zero trust** — A security approach that continuously verifies access rather than relying on network location alone.
