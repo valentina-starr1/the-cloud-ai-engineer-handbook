@@ -37,3 +37,4 @@ A concise reference to concepts used throughout the handbook. Entries are explan
 - **Parameter server** — A service that stores and distributes model parameters during distributed training.
 - **Pod** — The smallest deployable unit in Kubernetes, containing one or more closely related containers.
 - **Quantization** — Reducing the precision used for model weights or activations to lower memory use or improve execution speed.
+- **Rate limiting** — Restricting request volume over time to protect a service and allocate capacity fairly.
