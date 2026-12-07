@@ -31,3 +31,4 @@ A concise reference to concepts used throughout the handbook. Entries are explan
 - **Model artifact** — A packaged model file and related metadata required to load or serve a model.
 - **Model registry** — A catalog for storing model versions, metadata, and lifecycle or approval status.
 - **Multi-tenancy** — Serving multiple customers or workloads on shared infrastructure while maintaining appropriate isolation.
+- **Node pool** — A group of cluster nodes managed together with shared configuration and capacity characteristics.
