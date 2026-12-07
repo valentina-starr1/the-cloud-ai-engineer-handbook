@@ -25,3 +25,4 @@ A concise reference to concepts used throughout the handbook. Entries are explan
 - **Inference server** — A service that loads models and exposes prediction requests over a network interface.
 - **Ingress** — A rule or controller that routes external network traffic to services inside a cluster.
 - **Infrastructure as code** — Managing infrastructure configuration through version-controlled declarative or imperative files.
+- **Latency** — The elapsed time between a request being made and its response being available.
