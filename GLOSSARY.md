@@ -18,3 +18,4 @@ A concise reference to concepts used throughout the handbook. Entries are explan
 - **Embedding** — A numeric vector representation that captures useful semantic or structural properties of an item.
 - **Endpoint** — A network address through which a service or model accepts requests.
 - **Feature store** — A system for defining, managing, and serving features used by machine learning models.
+- **Fine-tuning** — Further training a pretrained model on a focused dataset to adapt its behavior to a task or domain.
