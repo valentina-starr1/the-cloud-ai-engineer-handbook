@@ -16,3 +16,4 @@ A concise reference to concepts used throughout the handbook. Entries are explan
 - **Data drift** — A change over time in the input data distribution compared with the data used during model development.
 - **Data plane** — The components that handle live requests or data processing in a distributed system.
 - **Embedding** — A numeric vector representation that captures useful semantic or structural properties of an item.
+- **Endpoint** — A network address through which a service or model accepts requests.
