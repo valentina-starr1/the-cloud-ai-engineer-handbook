@@ -17,3 +17,4 @@ A concise reference to concepts used throughout the handbook. Entries are explan
 - **Data plane** — The components that handle live requests or data processing in a distributed system.
 - **Embedding** — A numeric vector representation that captures useful semantic or structural properties of an item.
 - **Endpoint** — A network address through which a service or model accepts requests.
+- **Feature store** — A system for defining, managing, and serving features used by machine learning models.
