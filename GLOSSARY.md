@@ -14,3 +14,4 @@ A concise reference to concepts used throughout the handbook. Entries are explan
 - **Container** — A packaged application and its dependencies that runs with an isolated process environment.
 - **Control plane** — The components that manage configuration and lifecycle of a distributed system.
 - **Data drift** — A change over time in the input data distribution compared with the data used during model development.
+- **Data plane** — The components that handle live requests or data processing in a distributed system.
