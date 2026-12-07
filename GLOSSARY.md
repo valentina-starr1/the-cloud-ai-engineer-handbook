@@ -13,3 +13,4 @@ A concise reference to concepts used throughout the handbook. Entries are explan
 - **Checkpoint** — A saved snapshot of model or training state that allows work to resume or a model to be restored.
 - **Container** — A packaged application and its dependencies that runs with an isolated process environment.
 - **Control plane** — The components that manage configuration and lifecycle of a distributed system.
+- **Data drift** — A change over time in the input data distribution compared with the data used during model development.
