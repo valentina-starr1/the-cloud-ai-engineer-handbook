@@ -29,3 +29,4 @@ A concise reference to concepts used throughout the handbook. Entries are explan
 - **Load balancer** — A component that distributes requests across multiple service instances.
 - **LoRA** — Low-Rank Adaptation, a parameter-efficient fine-tuning method that trains small adapter matrices.
 - **Model artifact** — A packaged model file and related metadata required to load or serve a model.
+- **Model registry** — A catalog for storing model versions, metadata, and lifecycle or approval status.
