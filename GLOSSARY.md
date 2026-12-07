@@ -47,3 +47,4 @@ A concise reference to concepts used throughout the handbook. Entries are explan
 - **Stateful workload** — A workload that depends on persistent identity or data across restarts or rescheduling.
 - **Taint and toleration** — Kubernetes scheduling controls that repel workloads from selected nodes unless they explicitly tolerate the restriction.
 - **Token** — A unit of text processed by a language model; tokens may represent words, word fragments, or punctuation.
+- **Tracing** — Recording the path and timing of a request as it travels across services.
