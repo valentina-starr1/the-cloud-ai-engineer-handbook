@@ -34,3 +34,4 @@ A concise reference to concepts used throughout the handbook. Entries are explan
 - **Node pool** — A group of cluster nodes managed together with shared configuration and capacity characteristics.
 - **Observability** — The ability to understand system behavior from its outputs, commonly logs, metrics, and traces.
 - **Orchestration** — Coordinating the deployment, scheduling, and lifecycle of services or workloads.
+- **Parameter server** — A service that stores and distributes model parameters during distributed training.
