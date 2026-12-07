@@ -12,3 +12,4 @@ A concise reference to concepts used throughout the handbook. Entries are explan
 - **Canary release** — Sending a small share of production traffic to a new version before expanding the rollout.
 - **Checkpoint** — A saved snapshot of model or training state that allows work to resume or a model to be restored.
 - **Container** — A packaged application and its dependencies that runs with an isolated process environment.
+- **Control plane** — The components that manage configuration and lifecycle of a distributed system.
