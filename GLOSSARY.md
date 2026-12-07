@@ -41,3 +41,4 @@ A concise reference to concepts used throughout the handbook. Entries are explan
 - **Retrieval-augmented generation** — A pattern that retrieves relevant external information and supplies it as context to a generative model.
 - **Replication** — Keeping multiple copies of data or service instances to support availability or scale.
 - **Rollback** — Returning a deployment or configuration to a previously known version.
+- **Service-level objective** — A measurable reliability or performance target for a service over a defined period.
