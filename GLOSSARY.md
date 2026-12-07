@@ -43,3 +43,4 @@ A concise reference to concepts used throughout the handbook. Entries are explan
 - **Rollback** — Returning a deployment or configuration to a previously known version.
 - **Service-level objective** — A measurable reliability or performance target for a service over a defined period.
 - **Service mesh** — Infrastructure that manages service-to-service communication, often including traffic policy and telemetry.
+- **Shadow deployment** — Sending copies of production traffic to a new version for evaluation without using its responses for users.
