@@ -45,3 +45,4 @@ A concise reference to concepts used throughout the handbook. Entries are explan
 - **Service mesh** — Infrastructure that manages service-to-service communication, often including traffic policy and telemetry.
 - **Shadow deployment** — Sending copies of production traffic to a new version for evaluation without using its responses for users.
 - **Stateful workload** — A workload that depends on persistent identity or data across restarts or rescheduling.
+- **Taint and toleration** — Kubernetes scheduling controls that repel workloads from selected nodes unless they explicitly tolerate the restriction.
