@@ -26,3 +26,4 @@ A concise reference to concepts used throughout the handbook. Entries are explan
 - **Ingress** — A rule or controller that routes external network traffic to services inside a cluster.
 - **Infrastructure as code** — Managing infrastructure configuration through version-controlled declarative or imperative files.
 - **Latency** — The elapsed time between a request being made and its response being available.
+- **Load balancer** — A component that distributes requests across multiple service instances.
