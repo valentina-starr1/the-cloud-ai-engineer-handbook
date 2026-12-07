@@ -7,3 +7,4 @@ A concise reference to concepts used throughout the handbook. Entries are explan
 - **Accelerator** — Specialized hardware, such as a GPU, used to speed up compute-intensive workloads.
 
 - **Autoscaling** — Adjusting the number of service replicas or compute nodes in response to observed or forecast demand.
+- **Batch inference** — Running predictions over a collection of inputs together, often to improve throughput and resource efficiency.
