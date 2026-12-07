@@ -35,3 +35,4 @@ A concise reference to concepts used throughout the handbook. Entries are explan
 - **Observability** — The ability to understand system behavior from its outputs, commonly logs, metrics, and traces.
 - **Orchestration** — Coordinating the deployment, scheduling, and lifecycle of services or workloads.
 - **Parameter server** — A service that stores and distributes model parameters during distributed training.
+- **Pod** — The smallest deployable unit in Kubernetes, containing one or more closely related containers.
