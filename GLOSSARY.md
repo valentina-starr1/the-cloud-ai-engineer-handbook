@@ -48,3 +48,4 @@ A concise reference to concepts used throughout the handbook. Entries are explan
 - **Taint and toleration** — Kubernetes scheduling controls that repel workloads from selected nodes unless they explicitly tolerate the restriction.
 - **Token** — A unit of text processed by a language model; tokens may represent words, word fragments, or punctuation.
 - **Tracing** — Recording the path and timing of a request as it travels across services.
+- **Vector database** — A database designed to store and search vector representations, often by similarity.
