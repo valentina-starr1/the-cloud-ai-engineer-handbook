@@ -28,3 +28,4 @@ A concise reference to concepts used throughout the handbook. Entries are explan
 - **Latency** — The elapsed time between a request being made and its response being available.
 - **Load balancer** — A component that distributes requests across multiple service instances.
 - **LoRA** — Low-Rank Adaptation, a parameter-efficient fine-tuning method that trains small adapter matrices.
+- **Model artifact** — A packaged model file and related metadata required to load or serve a model.
