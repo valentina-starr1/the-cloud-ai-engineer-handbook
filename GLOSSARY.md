@@ -50,3 +50,4 @@ A concise reference to concepts used throughout the handbook. Entries are explan
 - **Tracing** — Recording the path and timing of a request as it travels across services.
 - **Vector database** — A database designed to store and search vector representations, often by similarity.
 - **Vertical scaling** — Increasing the resources, such as CPU or memory, assigned to a single node or instance.
+- **Virtual private cloud** — A logically isolated network environment in a cloud provider.
