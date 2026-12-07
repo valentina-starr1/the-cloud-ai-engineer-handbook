@@ -33,3 +33,4 @@ A concise reference to concepts used throughout the handbook. Entries are explan
 - **Multi-tenancy** — Serving multiple customers or workloads on shared infrastructure while maintaining appropriate isolation.
 - **Node pool** — A group of cluster nodes managed together with shared configuration and capacity characteristics.
 - **Observability** — The ability to understand system behavior from its outputs, commonly logs, metrics, and traces.
+- **Orchestration** — Coordinating the deployment, scheduling, and lifecycle of services or workloads.
