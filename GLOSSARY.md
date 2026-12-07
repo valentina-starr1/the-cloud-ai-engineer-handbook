@@ -39,3 +39,4 @@ A concise reference to concepts used throughout the handbook. Entries are explan
 - **Quantization** — Reducing the precision used for model weights or activations to lower memory use or improve execution speed.
 - **Rate limiting** — Restricting request volume over time to protect a service and allocate capacity fairly.
 - **Retrieval-augmented generation** — A pattern that retrieves relevant external information and supplies it as context to a generative model.
+- **Replication** — Keeping multiple copies of data or service instances to support availability or scale.
